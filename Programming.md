@@ -1,7 +1,7 @@
 Programming the Smart Power Bank Keep-Alive Module
 --------------------------------------------------
 
-You will need a programmer that supports ATtiny10 TPI protocol, this tutorial will be using a USBasp.
+You will need a programmer that supports ATtiny10 TPI protocol, this tutorial will be using a USBasp. Make sure it has the [latest firmware](https://www.fischl.de/usbasp/)!
 
 [[https://raw.github.com/zkemble/SmartPowerBankKeepAlive/master/wiki/main.jpg|align=center|alt=Main]]
 
