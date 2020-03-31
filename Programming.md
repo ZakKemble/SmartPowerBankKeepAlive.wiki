@@ -9,7 +9,7 @@ You will need a programmer that supports ATtiny10 TPI protocol, this tutorial wi
 2. Download [AVR-GCC](https://blog.zakkemble.net/avr-gcc-builds/).
 3. Open `/SmartPowerBankKeepAlive/firmware/runmake.bat` with your favourite text editor.
 4. Set the `COMPILER` variable to the location of the AVR-GCC bin folder (location must not contain spaces!), for example: `@set COMPILER=C:\Users\Bob\avr-gcc-9.2.0-x64-mingw\bin\`.
-5. Connect up the module and USPasp as shown here (an AVR ISP breakout board will be super handy here), the module will also need to be plugged into a USB port for power. Make sure the USBasp GND is connected to the module GND with a crocodile clip or something.
+5. Connect up the module and USBasp as shown here (an AVR ISP breakout board will be super handy here), the module will also need to be plugged into a USB port for power. Make sure the USBasp GND is connected to the module GND with a crocodile clip or something.
 
 [[https://raw.github.com/zkemble/SmartPowerBankKeepAlive/master/wiki/wiring.png|align=center|alt=Wiring]]
 [[https://raw.github.com/zkemble/SmartPowerBankKeepAlive/master/wiki/tpilabels.jpg|align=center|alt=TPI Labels]]
